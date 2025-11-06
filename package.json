@@ -1,0 +1,22 @@
+{
+  "name": "cron-worker",
+  "version": "1.0.0",
+  "description": "Cron worker for sense-plus-live API endpoints",
+  "main": "cron-worker.js",
+  "scripts": {
+    "start": "node cron-worker.js",
+    "test": "node cron-worker.js --test"
+  },
+  "keywords": [
+    "cron",
+    "worker",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.2"
+  }
+}
+
